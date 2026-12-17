@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-012605-C76A-ForestCriterionForObligatoryTripleSystems",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "85973ce51174e251afd238af78e57d0444f83fd9582f247305d53d831bb3fd11",
+      "source": {
+        "revision": "0a5020df0ff208725d54f74a4a892cbd383b7b74",
+        "path": "README.md",
+        "sha256": "0d7ab43c9e7f400af918b9b9686a2e3f216c65cb451d4b005d67845b79901e29",
+        "authors": [
+          "Christian Reiher"
+        ],
+        "locator": "Christian Reiher, Graphs of large girth, arXiv:2403.13571v1 (2024). Section 3.7, printed p. 42, immediately before Theorem 3.22. The question is stated and answered negatively in that section.",
+        "prior_credit": "Christian Reiher records the historical question and supplies an obligatory nonforest, the private-vertex expansion of the four-cycle. The original proposer of the forest criterion is unconfirmed."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is a finite triple system obligatory if and only if it is a forest?",
+          "title": "The historical forest criterion for obligatory triple systems",
+          "value": "A proof or a disproof decides the historical classification. The four-cycle expansion gives an exact finite test case."
+        },
+        "zh": {
+          "statement": "一个有限三元组系是否当且仅当它是森林时才必现？",
+          "title": "必现三元组系的历史森林判据",
+          "value": "证明或否证均可回答这项历史分类问题。四环扩张提供了一个明确的有限检验实例。"
+        }
+      }
+    }
+  }
 }
